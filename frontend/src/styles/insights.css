@@ -1,0 +1,18 @@
+.insight-page{max-width:75rem;margin:auto;color:var(--color-ink)}
+.insight-page header,.insight-page nav,.insight-page .actions,.insight-page form{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.insight-page header{justify-content:space-between}.insight-page h1{font:500 clamp(2rem,5vw,3rem) Spectral,serif}
+.insight-page h2{font:500 1.65rem Spectral,serif;margin:1.2rem 0 .7rem}.insight-page h3{font-weight:650;font-size:1.08rem}
+.insight-page nav{margin:1.3rem 0;border-bottom:1px solid var(--color-line);padding-bottom:.7rem}
+.insight-page button,.insight-page select,.insight-page input:not([type=checkbox]){padding:.45rem .8rem;border:1px solid var(--color-line);border-radius:.55rem;background:white;color:var(--color-evergreen)}
+.insight-page button[aria-pressed=true]{background:var(--color-evergreen);color:white}
+.insight-page fieldset{min-width:0}.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.9rem}
+.insight-page article{padding:1rem;background:white;border:1px solid var(--color-line);border-radius:1rem;margin:.5rem 0;overflow-wrap:anywhere}
+.insight-page article p{margin:.5rem 0}.insight-page small{color:var(--color-muted)}.insight-page .actions{margin-top:.75rem}
+.insight-page label{display:flex;gap:.5rem;align-items:center;margin:.4rem 0;flex-wrap:wrap}
+.insight-page a,.insight-page summary{color:var(--color-evergreen);text-decoration:underline;cursor:pointer}
+.insight-panel{padding:1rem;background:white;border:1px solid var(--color-line);border-radius:1rem;margin-block:1rem}
+.insight-page form[aria-label="Checkpoint editor"]{display:grid;max-width:42rem;align-items:stretch}
+.insight-page form[aria-label="Checkpoint editor"] label{display:grid;gap:.25rem}
+.insight-page textarea{padding:.5rem;border:1px solid var(--color-line);border-radius:.5rem;width:100%;min-width:0}
+.insight-page ol{list-style:decimal;padding-left:1.6rem}.insight-page blockquote{border-left:2px solid var(--color-line);padding:.5rem;margin:.5rem 0}
+

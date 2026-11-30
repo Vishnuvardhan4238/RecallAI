@@ -1,0 +1,11 @@
+.intelligence-page { max-width: 56rem; margin-inline: auto; }
+.intelligence-page form, .answer-card { margin-block: 1.25rem; padding: clamp(1rem, 3vw, 2rem); background: white; border: 1px solid var(--color-line); border-radius: 14px; }
+.intelligence-page label { display: grid; gap: .4rem; font-weight: 600; margin-bottom: 1rem; }
+.intelligence-page textarea, .intelligence-page select { width: 100%; padding: .65rem; border: 1px solid var(--color-line); border-radius: 8px; font: inherit; }
+.intelligence-page textarea { min-height: 5rem; resize: vertical; }
+.answer-card h2 { font-size: 1.15rem; font-weight: 650; }
+.answer-card p, .answer-card blockquote { white-space: pre-wrap; overflow-wrap: anywhere; margin-block: .8rem; }
+.answer-card ol { padding-left: 1.5rem; list-style: decimal; }
+.answer-card blockquote { padding-left: 1rem; border-left: 3px solid var(--color-evergreen); }
+.index-state button { text-decoration: underline; color: var(--color-evergreen); font-size: .85rem; }
+.index-state small { display: block; color: var(--color-danger); }

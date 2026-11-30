@@ -1,0 +1,16 @@
+.dialogue h1 {font-size:2rem;margin-bottom:1rem}
+.chat-grid {display:grid;grid-template-columns:minmax(10rem,14rem) minmax(0,1fr);gap:1.25rem;min-width:0}
+.chat-grid aside,.chat-main,.chat-message {border:1px solid var(--color-line);border-radius:.85rem;background:white;padding:1rem;min-width:0}
+.chat-grid aside {align-self:start;display:grid;gap:.6rem;max-height:70vh;overflow:auto}
+.chat-grid button:not(.button),.chat-grid a {color:var(--color-evergreen);text-decoration:underline;padding:.3rem}
+.chat-grid aside button {text-align:left;overflow-wrap:anywhere}.chat-grid aside .selected {background:#edf5ee;border-radius:.4rem}
+.chat-main h2 {font-size:1.25rem;font-weight:650}.chat-main form {display:grid;gap:.8rem;margin-top:1rem}
+.chat-grid select,.chat-grid textarea,.chat-grid input:not([type=checkbox]) {width:100%;border:1px solid var(--color-line);padding:.5rem;border-radius:.4rem}
+.chat-grid textarea {min-height:5rem}.chat-main fieldset label {display:inline-flex;gap:.4rem;margin:.3rem .8rem .3rem 0}
+.chat-tools {display:flex;flex-wrap:wrap;gap:.5rem}.chat-message {margin:.8rem 0;overflow-wrap:anywhere;overflow-x:auto}
+.chat-message header {display:flex;align-items:center;gap:1rem}.chat-message time {font-size:.75rem;color:var(--color-muted)}
+.chat-message.user {background:#f3f7f3}.chat-message p,.chat-message details {margin:.6rem 0}
+.chat-message ul,.chat-message ol {padding-left:1.5rem;list-style:revert}.chat-message h3 {font-weight:650}
+.chat-message pre {overflow:auto;background:#f3f5f4;padding:.6rem}.chat-message th,.chat-message td {border:1px solid var(--color-line);padding:.3rem}
+.chat-message blockquote {border-left:3px solid var(--color-evergreen);padding-left:.7rem}.dialogue [role=alert] {color:var(--color-danger)}
+@media(max-width:760px){.chat-grid {grid-template-columns:minmax(0,1fr)}.chat-grid aside {max-height:12rem}}
