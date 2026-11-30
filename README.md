@@ -1,5 +1,7 @@
 # RecallAI
 
+### 🚀 [LIVE DEMO](https://recall-ai-lac.vercel.app)
+
 [Prompt 5 setup, model settings, retrieval APIs and Windows commands](docs/INTELLIGENCE.md)
 
 RecallAI is a document intelligence workspace for reading, searching, and studying uploaded material. The dashboard shows API connectivity. My Documents accepts PDF, DOCX and TXT uploads. Search and AI Chat use indexed documents and show source passages.
